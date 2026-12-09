@@ -1,5 +1,3 @@
-import Combinatorics: permutations
-
 include("microwave.jl")
 
 instructions = split(read("input.txt", String), ' ')
