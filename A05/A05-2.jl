@@ -20,7 +20,8 @@ instructions = split(read("input.txt", String), ' ')
 println(instructions, "\n")
 
 # Recursion much more elegant than part 1 solution
-values = Set([]) # slow list lookups will be costly so store in set
+# Slow list lookups cause significant slowdown here so use a Set
+values = Set([])
 getValues(instructions, 0, values)
 
 #println(sort!(values))
