@@ -19,7 +19,7 @@ end
 instructions = split(read("input.txt", String), ' ')
 println(instructions, "\n")
 
-# Recursion much more elegant than the part 1 solution
+# Recursion much more elegant than part 1 solution
 values = []
 getValues(instructions, 0, values)
 
