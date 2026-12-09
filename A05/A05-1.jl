@@ -6,6 +6,8 @@ println(instructions, "\n")
 #=
 No need to interate over pairs/singlets/trivial instruction sets
 as covered by cases with leading backspaces
+
+Ugly solution but easy to code
 =#
 values = []
 for i1 in instructions

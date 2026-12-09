@@ -23,6 +23,6 @@ println(instructions, "\n")
 values = []
 getValues(instructions, 0, values)
 
-sort!(values)
+#println(sort!(values))
 println(length(values))
 println(sum(values))
