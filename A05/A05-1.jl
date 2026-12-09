@@ -2,22 +2,6 @@ import Combinatorics: permutations
 
 include("microwave.jl")
 
-function apply(instruction, mw)
-    if instruction[2] == 'o'
-        OCT(mw)
-    elseif instruction[2] == 'b'
-        bksp(mw)
-    elseif instruction[2] == '*'
-        mulA(mw, parse(Int, instruction[3]))
-    elseif instruction[2] == '/'
-        divA(mw, parse(Int, instruction[3]))
-    elseif length(instruction) == 6
-        AtoB(mw, parse(Int, instruction[2]), parse(Int, instruction[5]))
-    elseif instruction[3] == ']'
-        A(mw, parse(Int, instruction[2]))
-    end
-end
-
 instructions = split(read("input.txt", String), ' ')
 println(instructions, "\n")
 
